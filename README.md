@@ -1,70 +1,285 @@
-# Getting Started with Create React App
+# PC Logic - Computer & Security Solutions Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Project Overview
 
-## Available Scripts
+This is a Single Page Application (SPA) website developed for **PC Logic**, a computer and security solutions business based in the Philippines. The project was created as part of a website development initiative to establish their online presence and provide customers with an easy way to browse their products and learn about their services.
 
-In the project directory, you can run:
+## Chosen Business
 
-### `npm start`
+**PC Logic** is the trade name of **RET888 Technology Corp.**, a System and Security Solutions based company operating in the Philippines. They specialize in:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Computer Products and their components and parts
+- Security Solutions (CCTV systems, Access control systems)
+- Maintenance and Support services
+- Catering to clients all over the country
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Business Information:
+- **Email:** pclogicbalibago@gmail.com
+- **Phone:** 0917 749 8881
+- **Facebook Page:** [https://www.facebook.com/pclogic.ph/](https://www.facebook.com/pclogic.ph/)
 
-### `npm test`
+## Justification for choosing this business
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+PC Logic currently does not have a dedicated website. Their online presence is limited to their Facebook page, which restricts their ability to:
 
-### `npm run build`
+1. **Showcase Products Effectively** - Facebook is not optimized for browsing product catalogs with filtering and search capabilities
+2. **Professional Brand Image** - A dedicated website establishes credibility and professionalism in the B2B and B2C markets
+3. **Search Engine Visibility** - Without a website, potential customers cannot find them through Google searches
+4. **Detailed Product Information** - Facebook posts are limited in how much technical detail can be presented
+5. **Customer Experience** - A website provides better navigation, organization, and user experience compared to scrolling through social media posts
+6. **24/7 Accessibility** - A website serves as an always-available product catalog and information resource
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+This website aims to solve these problems by providing a modern, responsive, and user-friendly platform for PC Logic to showcase their products and services.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Technologies Used
 
-### `npm run eject`
+- **React 19.2.3** - Latest version of React for building the user interface
+- **React Router DOM 7.11.0** - Client-side routing for SPA functionality
+- **React Bootstrap 2.10.10** - Bootstrap components for React
+- **Bootswatch** - Bootstrap theme for consistent styling
+- **Create React App** - Project setup and build configuration
+- **Font Awesome** - Icon library for UI elements
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Project Routes
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+The application consists of the following routes:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### 1. **Home Page** (`/`)
+The landing page that welcomes visitors to PC Logic.
 
-## Learn More
+**Features:**
+- Hero banner with store front image and call-to-action
+- Welcome message introducing PC Logic
+- "About Us" button linking to company information
+- Featured Products section displaying 4 highlighted products
+- "View All Products" button for easy navigation to the full catalog
+- Responsive design for mobile, tablet, and desktop viewing
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### 2. **About Page** (`/about`)
+Detailed information about PC Logic and their services.
 
-### Code Splitting
+**Features:**
+- Company logo display
+- Comprehensive company description
+- Business specializations and services offered
+- Contact information (email and phone)
+- Direct link to Facebook page
+- Professional card layout with responsive design
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+---
 
-### Analyzing the Bundle Size
+### 3. **Product Listing Page** (`/products`)
+A comprehensive product catalog with advanced filtering and sorting capabilities.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+**Features:**
+- Search functionality (search by product name or category)
+- Category filter (All, Storage, Peripherals, Components, etc.)
+- Sort options:
+  - Price: Low to High
+  - Price: High to Low
+  - Rating: High to Low
+  - Reviews: High to Low
+- Clear filters button
+- Product count display
+- Responsive grid layout (adjusts columns based on screen size)
+- Product cards showing:
+  - Product image
+  - Product name
+  - Star rating and review count
+  - Price in Philippine Pesos (₱)
+  - Out of stock badge (when applicable)
+  - Clickable links to product details
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### 4. **Product Detail Page** (`/product/:id`)
+Individual product page with complete information and purchase options.
 
-### Advanced Configuration
+**Features:**
+- Back button for easy navigation
+- Large product image
+- Product name and brand badge
+- Category badge
+- Star rating with review count
+- Detailed product description
+- Price in Philippine Pesos (₱)
+- Stock availability indicator
+- Quantity selector (if in stock)
+- Add to Cart button with success notification
+- Responsive layout (image on left, details on right for desktop; stacked on mobile)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+---
 
-### Deployment
+## Reusable Components
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+The application follows React best practices by using reusable components:
 
-### `npm run build` fails to minify
+### **Header Component** (`/components/Header.jsx`)
+- Navigation bar with PC Logic branding
+- Links to Home and Product Listing pages
+- Responsive mobile menu (hamburger icon)
+- Consistent across all pages
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### **Footer Component** (`/components/Footer.jsx`)
+- Company information
+- Quick links (Home, Products, About)
+- Social media links
+- Copyright information
+- Responsive layout
+
+### **Product Component** (`/components/Product.jsx`)
+- Reusable product card
+- Displays product image, name, rating, and price
+- Out of stock badge when applicable
+- Clickable to navigate to product details
+- Used in both Home and Product Listing pages
+
+### **Rating Component** (`/components/Rating.jsx`)
+- Star rating display
+- Half-star support for decimal ratings
+- Review count display
+- Used in Product cards and Product Detail page
+
+---
+
+## Dummy Data
+
+The application uses a `products.js` file containing dummy product data with proper naming conventions:
+
+- Product IDs
+- Product names
+- Images
+- Descriptions
+- Brand information
+- Category classification
+- Prices (in Philippine Pesos)
+- Stock quantities
+- Ratings (1-5 stars)
+- Number of reviews
+
+All data follows consistent camelCase naming conventions for JavaScript objects.
+
+---
+
+## Features Implemented
+
+✅ **Mobile Responsive Design** - Works seamlessly on phones, tablets, and desktops
+✅ **Single Page Application (SPA)** - No page reloads, smooth navigation
+✅ **Informative Landing Page** - Clear presentation of company information
+✅ **Component Reusability** - Modular components used throughout the app
+✅ **No Console Errors** - Clean code with no runtime errors or warnings (except vendor CSS)
+✅ **Custom Dummy Data** - Realistic product information formatted properly
+
+---
+
+## Installation and Setup
+
+### Prerequisites
+- Node.js (v14 or higher)
+- npm (v6 or higher)
+
+### Steps to Run Locally
+
+1. **Clone the repository**
+   ```bash
+   cd frontend
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Environment Configuration**
+   
+   A `.env` file is included in the project root with the following configuration:
+   ```
+   GENERATE_SOURCEMAP=false
+   ```
+   This disables source map generation to suppress vendor CSS warnings during development.
+
+4. **Start the development server**
+   ```bash
+   npm start
+   ```
+
+4. **Open in browser**
+   - The application will automatically open at [http://localhost:3000](http://localhost:3000)
+
+5. **Build for production**
+   ```bash
+   npm run build
+   ```
+
+---
+
+## Project Structure
+
+```
+frontend/
+├── public/
+│   ├── images/          # Product images and assets
+│   ├── index.html
+│   └── manifest.json
+├── src/
+│   ├── components/
+│   │   ├── Footer.jsx   # Footer component
+│   │   ├── Header.jsx   # Navigation header
+│   │   ├── Product.jsx  # Product card component
+│   │   └── Rating.jsx   # Star rating component
+│   ├── screens/
+│   │   ├── About.jsx         # About page
+│   │   ├── Home.jsx          # Landing page
+│   │   ├── ProductDetail.jsx # Individual product page
+│   │   └── ProductView.jsx   # Product listing page
+│   ├── App.js           # Main app with routing
+│   ├── products.js      # Dummy product data
+│   ├── index.js         # App entry point
+│   └── bootstrap.min.css     # Bootstrap styling
+└── package.json
+```
+
+---
+
+## Future Enhancements
+
+Potential features for future development:
+- Shopping cart functionality
+- User authentication and accounts
+- Order management system
+- Payment integration
+- Admin panel for product management
+- Customer reviews and ratings
+- Wishlist feature
+- Live chat support
+
+---
+
+## Client Reference
+
+**PC Logic** can be found on Facebook:
+- [https://www.facebook.com/pclogic.ph/](https://www.facebook.com/pclogic.ph/)
+
+This is currently their primary online presence where they post products and interact with customers.
+
+---
+
+## Contact
+
+For questions about this project, please refer to the assignment submission or contact through the appropriate academic channels.
+
+---
+
+## License
+
+This project was created for educational purposes as part of a web development course assignment.
+
+---
+
+**Developed with ❤️ for PC Logic - Your Trusted Computer & Security Solutions Partner**
